@@ -1,0 +1,14 @@
+{
+  "name": "synastia-methods",
+  "version": "0.1.0",
+  "description": "Is one person really starting every chat, and how long does each of you wait in a silence? An exact binomial test and a Kaplan-Meier median for two-person chats. No dependencies.",
+  "keywords": ["chat", "whatsapp", "binomial-test", "kaplan-meier", "survival-analysis", "statistics"],
+  "license": "MIT",
+  "homepage": "https://synastia.com/methods",
+  "repository": "github:lunonis/synastia-methods",
+  "type": "module",
+  "exports": "./src/index.js",
+  "files": ["src", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test" }
+}
